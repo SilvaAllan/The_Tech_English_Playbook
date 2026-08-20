@@ -5,6 +5,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Required for GitHub Pages project sites, which are served from
+    // https://USER.github.io/REPO/ instead of the domain root.
+    base: '/The_Tech_English_Playbook/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
