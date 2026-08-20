@@ -1,0 +1,6 @@
+{
+  "name": "The Tech English Playbook",
+  "description": "An interactive guide for tech professionals: 10 essential phrases, live intro compiler, agile workflow map, false friends debugger, audio pronunciations, and speaking practice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
